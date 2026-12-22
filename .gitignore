@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.log
+*.db*
+*.xlsx
+*.csv
+data/
+output/
+bkf_sync_output/
+transcripts/
+*.wav
+*.mp3
+*.m4a

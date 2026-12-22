@@ -1,0 +1,52 @@
+{
+  "score_per_rule": 20,
+  "rules": [
+    {
+      "id": "1",
+      "name": "开场问候",
+      "type": "required_any",
+      "keywords": [
+        "您好"
+      ],
+      "scope": "start",
+      "window_chars": 15
+    },
+    {
+      "id": "2",
+      "name": "确认诉求",
+      "type": "required_any",
+      "keywords": [
+        "确认"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "投诉安抚",
+      "type": "conditional_required_any",
+      "keywords": [
+        "抱歉"
+      ],
+      "condition_keywords": [
+        "投诉"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "避免推诿",
+      "type": "forbidden_any",
+      "keywords": [
+        "不归我管"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "结束致谢",
+      "type": "required_any",
+      "keywords": [
+        "感谢"
+      ],
+      "scope": "end",
+      "window_chars": 12
+    }
+  ]
+}
